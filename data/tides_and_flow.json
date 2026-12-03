@@ -1,55 +1,5 @@
 [
   {
-    "datetime": "2026-11-02 06:25",
-    "tide_height": 1.17,
-    "tide_band": {
-      "min": 1.15,
-      "max": 99.0,
-      "label": "Too high",
-      "colour": "#e57373"
-    },
-    "opw": {
-      "datetime": "2026-11-02 06:25",
-      "level": 1.107,
-      "diff_minutes": 0.0
-    },
-    "opw_band": {
-      "min": 1.0,
-      "max": 1.12,
-      "label": "Good",
-      "colour": "#81c784"
-    },
-    "overall": {
-      "label": "Tide too high",
-      "colour": "#e57373"
-    }
-  },
-  {
-    "datetime": "2026-11-02 19:40",
-    "tide_height": 0.94,
-    "tide_band": {
-      "min": 0.0,
-      "max": 1.0,
-      "label": "Good",
-      "colour": "#4caf50"
-    },
-    "opw": {
-      "datetime": "2026-11-02 19:40",
-      "level": 1.095,
-      "diff_minutes": 0.0
-    },
-    "opw_band": {
-      "min": 1.0,
-      "max": 1.12,
-      "label": "Good",
-      "colour": "#81c784"
-    },
-    "overall": {
-      "label": "On",
-      "colour": "#2e7d32"
-    }
-  },
-  {
     "datetime": "2026-11-03 08:11",
     "tide_height": 1.18,
     "tide_band": {
@@ -1443,6 +1393,56 @@
       "max": 1.24,
       "label": "Good",
       "colour": "#4caf50"
+    },
+    "overall": {
+      "label": "On",
+      "colour": "#2e7d32"
+    }
+  },
+  {
+    "datetime": "2026-12-02 07:26",
+    "tide_height": 1.07,
+    "tide_band": {
+      "min": 1.0,
+      "max": 1.15,
+      "label": "Marginal",
+      "colour": "#f0c070"
+    },
+    "opw": {
+      "datetime": "2026-12-02 07:25",
+      "level": 1.127,
+      "diff_minutes": 1.0
+    },
+    "opw_band": {
+      "min": 1.12,
+      "max": 1.24,
+      "label": "Good",
+      "colour": "#4caf50"
+    },
+    "overall": {
+      "label": "Marginal",
+      "colour": "#f0c070"
+    }
+  },
+  {
+    "datetime": "2026-12-02 20:14",
+    "tide_height": 0.83,
+    "tide_band": {
+      "min": 0.0,
+      "max": 1.0,
+      "label": "Good",
+      "colour": "#4caf50"
+    },
+    "opw": {
+      "datetime": "2026-12-02 20:15",
+      "level": 1.108,
+      "diff_minutes": 1.0
+    },
+    "opw_band": {
+      "min": 1.0,
+      "max": 1.12,
+      "label": "Good",
+      "colour": "#81c784"
     },
     "overall": {
       "label": "On",
