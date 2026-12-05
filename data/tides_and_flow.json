@@ -1,55 +1,5 @@
 [
   {
-    "datetime": "2026-11-04 09:16",
-    "tide_height": 1.04,
-    "tide_band": {
-      "min": 1.0,
-      "max": 1.15,
-      "label": "Marginal",
-      "colour": "#f0c070"
-    },
-    "opw": {
-      "datetime": "2026-11-04 09:15",
-      "level": 0.827,
-      "diff_minutes": 1.0
-    },
-    "opw_band": {
-      "min": 0.75,
-      "max": 0.88,
-      "label": "Low & shallow",
-      "colour": "#f0c070"
-    },
-    "overall": {
-      "label": "Marginal",
-      "colour": "#f0c070"
-    }
-  },
-  {
-    "datetime": "2026-11-04 21:46",
-    "tide_height": 0.7,
-    "tide_band": {
-      "min": 0.0,
-      "max": 1.0,
-      "label": "Good",
-      "colour": "#4caf50"
-    },
-    "opw": {
-      "datetime": "2026-11-04 21:45",
-      "level": 0.826,
-      "diff_minutes": 1.0
-    },
-    "opw_band": {
-      "min": 0.75,
-      "max": 0.88,
-      "label": "Low & shallow",
-      "colour": "#f0c070"
-    },
-    "overall": {
-      "label": "On",
-      "colour": "#2e7d32"
-    }
-  },
-  {
     "datetime": "2026-11-05 10:04",
     "tide_height": 0.86,
     "tide_band": {
@@ -1462,6 +1412,31 @@
       "datetime": "2026-12-04 09:25",
       "level": 1.102,
       "diff_minutes": 2.0
+    },
+    "opw_band": {
+      "min": 1.0,
+      "max": 1.12,
+      "label": "Good",
+      "colour": "#81c784"
+    },
+    "overall": {
+      "label": "On",
+      "colour": "#2e7d32"
+    }
+  },
+  {
+    "datetime": "2026-12-04 21:51",
+    "tide_height": 0.81,
+    "tide_band": {
+      "min": 0.0,
+      "max": 1.0,
+      "label": "Good",
+      "colour": "#4caf50"
+    },
+    "opw": {
+      "datetime": "2026-12-04 21:50",
+      "level": 1.106,
+      "diff_minutes": 1.0
     },
     "opw_band": {
       "min": 1.0,
