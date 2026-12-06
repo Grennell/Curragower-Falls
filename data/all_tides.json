@@ -1,27 +1,5 @@
 [
   {
-    "datetime": "2026-11-05 10:04",
-    "tide_height": 0.86,
-    "tide_band": {
-      "min": 0.0,
-      "max": 1.0,
-      "label": "Good",
-      "colour": "#4caf50"
-    },
-    "is_future": false
-  },
-  {
-    "datetime": "2026-11-05 22:26",
-    "tide_height": 0.58,
-    "tide_band": {
-      "min": 0.0,
-      "max": 1.0,
-      "label": "Good",
-      "colour": "#4caf50"
-    },
-    "is_future": false
-  },
-  {
     "datetime": "2026-11-06 10:43",
     "tide_height": 0.7,
     "tide_band": {
@@ -657,7 +635,7 @@
       "label": "Good",
       "colour": "#4caf50"
     },
-    "is_future": true
+    "is_future": false
   },
   {
     "datetime": "2026-12-06 10:52",
@@ -781,8 +759,8 @@
     "is_future": true
   },
   {
-    "datetime": "2026-12-12 10:12",
-    "tide_height": 0.9,
+    "datetime": "2026-12-12 01:59",
+    "tide_height": 0.86,
     "tide_band": {
       "min": 0.0,
       "max": 1.0,
@@ -792,8 +770,30 @@
     "is_future": true
   },
   {
-    "datetime": "2026-12-12 22:32",
-    "tide_height": 0.78,
+    "datetime": "2026-12-12 14:31",
+    "tide_height": 0.75,
+    "tide_band": {
+      "min": 0.0,
+      "max": 1.0,
+      "label": "Good",
+      "colour": "#4caf50"
+    },
+    "is_future": true
+  },
+  {
+    "datetime": "2026-12-13 10:52",
+    "tide_height": 0.82,
+    "tide_band": {
+      "min": 0.0,
+      "max": 1.0,
+      "label": "Good",
+      "colour": "#4caf50"
+    },
+    "is_future": true
+  },
+  {
+    "datetime": "2026-12-13 23:08",
+    "tide_height": 0.77,
     "tide_band": {
       "min": 0.0,
       "max": 1.0,
