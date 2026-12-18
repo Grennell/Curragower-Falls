@@ -1,16 +1,5 @@
 [
   {
-    "datetime": "2026-12-18 07:25",
-    "tide_height": 1.22,
-    "tide_band": {
-      "min": 1.15,
-      "max": 99.0,
-      "label": "Too high",
-      "colour": "#e57373"
-    },
-    "is_future": true
-  },
-  {
     "datetime": "2026-12-18 20:09",
     "tide_height": 1.06,
     "tide_band": {
