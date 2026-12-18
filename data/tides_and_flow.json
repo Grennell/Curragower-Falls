@@ -1459,9 +1459,9 @@
       "colour": "#e57373"
     },
     "opw": {
-      "datetime": "2026-12-18 07:15",
-      "level": 0.856,
-      "diff_minutes": 10.0
+      "datetime": "2026-12-18 07:25",
+      "level": 0.854,
+      "diff_minutes": 0.0
     },
     "opw_band": {
       "min": 0.75,
