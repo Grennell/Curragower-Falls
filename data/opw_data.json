@@ -1,25 +1,5 @@
 [
   {
-    "datetime": "2026-11-23 11:25",
-    "level": 1.137,
-    "opw_band": {
-      "min": 1.12,
-      "max": 1.24,
-      "label": "Good",
-      "colour": "#4caf50"
-    }
-  },
-  {
-    "datetime": "2026-11-23 23:40",
-    "level": 1.038,
-    "opw_band": {
-      "min": 1.0,
-      "max": 1.12,
-      "label": "Good",
-      "colour": "#81c784"
-    }
-  },
-  {
     "datetime": "2026-11-24 12:05",
     "level": 1.144,
     "opw_band": {
@@ -587,6 +567,16 @@
       "max": 1.37,
       "label": "Best",
       "colour": "#2e7d32"
+    }
+  },
+  {
+    "datetime": "2026-12-24 00:05",
+    "level": 1.14,
+    "opw_band": {
+      "min": 1.12,
+      "max": 1.24,
+      "label": "Good",
+      "colour": "#4caf50"
     }
   }
 ]
