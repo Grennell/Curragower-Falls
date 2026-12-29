@@ -132,8 +132,30 @@
     "is_future": true
   },
   {
-    "datetime": "2027-01-04 03:27",
-    "tide_height": 0.55,
+    "datetime": "2027-01-04 10:31",
+    "tide_height": 1.06,
+    "tide_band": {
+      "min": 1.0,
+      "max": 1.15,
+      "label": "Marginal",
+      "colour": "#f0c070"
+    },
+    "is_future": true
+  },
+  {
+    "datetime": "2027-01-04 22:49",
+    "tide_height": 1.05,
+    "tide_band": {
+      "min": 1.0,
+      "max": 1.15,
+      "label": "Marginal",
+      "colour": "#f0c070"
+    },
+    "is_future": true
+  },
+  {
+    "datetime": "2027-01-05 04:22",
+    "tide_height": 0.68,
     "tide_band": {
       "min": 0.0,
       "max": 1.0,
@@ -143,8 +165,8 @@
     "is_future": true
   },
   {
-    "datetime": "2027-01-04 16:09",
-    "tide_height": 0.38,
+    "datetime": "2027-01-05 17:06",
+    "tide_height": 0.54,
     "tide_band": {
       "min": 0.0,
       "max": 1.0,
