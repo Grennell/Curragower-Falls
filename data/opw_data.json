@@ -588,5 +588,15 @@
       "label": "Best",
       "colour": "#2e7d32"
     }
+  },
+  {
+    "datetime": "2026-12-30 18:10",
+    "level": 1.405,
+    "opw_band": {
+      "min": 1.37,
+      "max": 1.49,
+      "label": "High / good",
+      "colour": "#26a69a"
+    }
   }
 ]
