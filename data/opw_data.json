@@ -1,25 +1,5 @@
 [
   {
-    "datetime": "2026-12-01 06:00",
-    "level": 0.881,
-    "opw_band": {
-      "min": 0.88,
-      "max": 1.0,
-      "label": "Good",
-      "colour": "#aed6a8"
-    }
-  },
-  {
-    "datetime": "2026-12-01 19:00",
-    "level": 1.132,
-    "opw_band": {
-      "min": 1.12,
-      "max": 1.24,
-      "label": "Good",
-      "colour": "#4caf50"
-    }
-  },
-  {
     "datetime": "2026-12-02 07:25",
     "level": 1.127,
     "opw_band": {
