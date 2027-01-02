@@ -1,16 +1,5 @@
 [
   {
-    "datetime": "2027-01-02 08:47",
-    "tide_height": 1.17,
-    "tide_band": {
-      "min": 1.15,
-      "max": 99.0,
-      "label": "Too high",
-      "colour": "#e57373"
-    },
-    "is_future": true
-  },
-  {
     "datetime": "2027-01-02 21:16",
     "tide_height": 1.1,
     "tide_band": {

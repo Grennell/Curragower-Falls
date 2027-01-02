@@ -1448,5 +1448,18 @@
       "label": "Marginal",
       "colour": "#f0c070"
     }
+  },
+  {
+    "datetime": "2027-01-02 08:47",
+    "tide_height": 1.17,
+    "tide_band": {
+      "min": 1.15,
+      "max": 99.0,
+      "label": "Too high",
+      "colour": "#e57373"
+    },
+    "opw": null,
+    "opw_band": null,
+    "overall": null
   }
 ]
